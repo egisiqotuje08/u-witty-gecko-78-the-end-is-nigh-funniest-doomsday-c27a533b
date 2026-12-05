@@ -14,6 +14,7 @@ Entry (158 chars, cap 200):
 - Duel confirm median-5: 1.0 / 0.8 / 1.0, bigLoss 0.
 - Ultratier (opus-5.5) prejudge: 9.3/10.
 - Iteration 1 best (Y2038 fridge line) scored prejudge 91; iteration 2 rebuilt around explicit world-ends stakes per judge notes.
+- A tightened variant ("closes all 8 billion human tickets as resolved") was tested in confirm and rejected: duel-5 vs the strongest reference fell to 0.55 with 4 big-loss calls, so the original wording stands.
 
 ## Quad QC (§21)
 - CHECK: brief compliance verified (date+reason one idea, 158/200 chars, English = brief language); local run writes exact entry text to /output/entry.txt (158 bytes, verified).
